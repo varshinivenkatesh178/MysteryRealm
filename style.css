@@ -1,0 +1,128 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    background: #050505;
+    font-family: Georgia, serif;
+    color: white;
+}
+
+#game-container {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+#game-container canvas {
+    display: block;
+}
+
+#start-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.92)),
+        radial-gradient(circle, #39251d, #080606 75%);
+}
+
+#start-screen h1 {
+    font-size: clamp(42px, 8vw, 85px);
+    letter-spacing: 12px;
+    color: #d4a65a;
+    text-shadow: 0 0 25px #9c4b20;
+}
+
+#start-screen p {
+    margin-top: 18px;
+    letter-spacing: 4px;
+    color: #c5b9a7;
+}
+
+#start-screen .intro {
+    letter-spacing: 1px;
+    font-size: 16px;
+    margin: 35px 20px;
+}
+
+#start-button {
+    padding: 16px 38px;
+    margin-top: 15px;
+    border: 1px solid #d4a65a;
+    background: #29170f;
+    color: #f4d59b;
+    font-size: 16px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#start-button:hover {
+    background: #8c5425;
+    box-shadow: 0 0 25px #b87935;
+}
+
+.controls {
+    font-size: 12px;
+    margin-top: 45px;
+}
+
+#hud {
+    display: none;
+    position: fixed;
+    z-index: 5;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    pointer-events: none;
+}
+
+#room-name {
+    font-size: 23px;
+    color: #e8c58a;
+    text-shadow: 0 2px 8px black;
+}
+
+#objective {
+    margin-top: 10px;
+    color: #ddd;
+    font-size: 14px;
+    text-shadow: 0 2px 8px black;
+}
+
+#message {
+    position: fixed;
+    bottom: 12%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #f2d49d;
+    font-size: 18px;
+    text-align: center;
+    text-shadow: 0 2px 8px black;
+    width: 90%;
+}
+
+@media (max-width: 600px) {
+    #start-screen h1 {
+        letter-spacing: 5px;
+    }
+
+    #room-name {
+        font-size: 18px;
+    }
+
+    #message {
+        font-size: 15px;
+    }
+}
